@@ -1,56 +1,54 @@
+
 # 🚆 Train Ticket Reservation System
 
-A full-stack web application developed using the **MERN stack** (MongoDB, Express.js, React.js, Node.js) that enables users to search for trains, book tickets, and manage reservations seamlessly. The application features user authentication, real-time data handling, and cloud database integration using MongoDB Atlas.
+A full-stack **MERN** web application for train ticket booking and management. This platform allows users to search for trains, book tickets, and manage reservations efficiently, with real-time data integration and secure login. Admin users can control train schedules and bookings through a dedicated panel.
 
 ---
 
 ## 📌 Features
 
-- **User Authentication**: Secure registration and login functionalities.
-- **Train Search**: Search trains based on source and destination.
-- **Ticket Booking**: Book tickets by providing passenger details and selecting seats.
-- **Reservation Management**: View and cancel existing bookings.
-- **Admin Panel**: Manage train schedules and monitor bookings.
-- **Responsive Design**: Ensures optimal viewing experience across devices.
-- **Cloud Integration**: Utilizes MongoDB Atlas for database hosting.
+- 🔐 **User Authentication** – Secure signup & login
+- 🔍 **Train Search** – Search based on source & destination
+- 🎫 **Ticket Booking** – Book tickets with seat selection
+- 📋 **Reservation Management** – View & cancel tickets
+- 🛠️ **Admin Panel** – Manage trains & monitor reservations
+- 📱 **Responsive Design** – Mobile-friendly UI
+- ☁️ **MongoDB Atlas Integration** – Cloud-hosted database
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Frontend**:
-- HTML
-- CSS
-- JavaScript
+### Frontend
 - React.js
+- HTML, CSS, JavaScript
 
-**Backend**:
+### Backend
 - Node.js
 - Express.js
 
-**Database**:
-- MongoDB (Hosted on MongoDB Atlas)
+### Database
+- MongoDB (MongoDB Atlas or Localhost)
 
-**Tools & Services**:
+### Tools & Services
 - Visual Studio Code
-- Git & GitHub
 - Postman
+- Git & GitHub
 - MongoDB Compass
 - Render (for backend deployment)
 
 ---
 
-## 📂 Project Structure
+## 📂 Folder Structure
 
 ```
-
-/client             -> React frontend
-/server             -> Express backend
-/server/models      -> MongoDB schemas
-/server/routes      -> API endpoints
-/public             -> Static assets
-
-````
+Train-Booking-System1/
+├── client/              # React frontend
+├── server/              # Express backend
+│   ├── models/          # MongoDB schemas
+│   ├── routes/          # API routes
+├── public/              # Static files (if needed)
+```
 
 ---
 
@@ -58,96 +56,93 @@ A full-stack web application developed using the **MERN stack** (MongoDB, Expres
 
 ### Prerequisites
 
-- Node.js and npm installed
-- MongoDB Atlas account
-- Git installed
+- Node.js and npm
+- Git
+- MongoDB Atlas or Localhost
 
 ### Installation
 
-1. **Clone the repository**
+1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Kjjustin/Train-Booking-System1.git
+   git clone https://github.com/hrithik081/Train-Booking-System1.git
    cd Train-Booking-System1
+   ```
 
-2. **Install backend dependencies**
-
+2. **Install Backend Dependencies**
    ```bash
    cd server
    npm install
    ```
 
-3. **Install frontend dependencies**
-
+3. **Install Frontend Dependencies**
    ```bash
    cd ../client
    npm install
    ```
 
-4. **Configure environment variables**
+4. **Configure Environment Variables**
 
-   Create a `.env` file in the `/server` directory with the following content:
-
-   ```
+   Create a `.env` file in the `server/` directory:
+   ```env
    MONGO_URI=your_mongodb_connection_string
    PORT=5000
    ```
-- Use `mongodb://127.0.0.1:27017/trainDB` to connect locally via MongoDB Compass.  
-- Use `mongodb+srv://k_j_justin:12345@cluster0.kx0aczh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0` for live deployment via MongoDB Atlas.
 
-5. **Run the application**
+   Example values:
+   - Local: `mongodb://127.0.0.1:27017/trainDB`
+   - Atlas: `mongodb+srv://hrithik:12345@cluster0.kx0aczh.mongodb.net/?retryWrites=true&w=majority`
 
-   * Start the backend server:
+5. **Run the Application**
 
+   - Start Backend:
      ```bash
      cd server
      npm start
      ```
 
-   * Start the frontend application:
-
+   - Start Frontend:
      ```bash
      cd client
      npm start
      ```
 
-   Access the application at `http://localhost:3000`.
+   Open your browser and visit: [http://localhost:3000](http://localhost:3000)
 
 ---
 
-## 🧪 API Testing
+## 🧪 API Endpoints
 
-Utilize **Postman** or a similar API testing tool to test the following endpoints:
+| Method | Endpoint        | Description               |
+|--------|------------------|---------------------------|
+| POST   | `/register`      | Register a new user       |
+| POST   | `/login`         | User login                |
+| GET    | `/trains`        | Get available trains      |
+| POST   | `/book`          | Book a ticket             |
+| DELETE | `/cancel/:id`    | Cancel a booking          |
+| GET    | `/bookings`      | View user bookings        |
 
-* `POST /register` – Register a new user
-* `POST /login` – Authenticate a user
-* `GET /trains` – Retrieve available trains
-* `POST /book` – Book a train ticket
-* `DELETE /cancel/:id` – Cancel a booking
-* `GET /bookings` – View user's bookings
-
-Ensure the backend server is running before testing these endpoints.
+Test with tools like **Postman** or Thunder Client.
 
 ---
 
 ## 🌐 Future Enhancements
 
-* **Payment Integration**: Incorporate a secure payment gateway for ticket purchases.
-* **Real-time Updates**: Implement real-time train tracking and status updates.
-* **Mobile Application**: Develop a mobile version using React Native.
-* **AI Chatbot**: Integrate a chatbot for user assistance and support.
-* **Multi-language Support**: Provide support for multiple languages to cater to a diverse user base.
+- 💳 Payment Gateway Integration
+- 📡 Real-Time Train Status
+- 📱 React Native Mobile App
+- 🤖 Chatbot for Support
+- 🌍 Multi-language Support
 
 ---
 
-##  Author
+## 👤 Author
 
-**K J Justin**
-GitHub: [@Kjjustin](https://github.com/Kjjustin)
+**Hrithik V S**  
+📧 Email: hrithikvs07@gmail.com  
+🔗 GitHub: [@hrithik081](https://github.com/hrithik081)
 
 ---
 
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
-
-
